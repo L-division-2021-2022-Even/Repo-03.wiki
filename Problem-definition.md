@@ -14,7 +14,7 @@
 |12|What is the dimension of bed you will be using?|1Feet X 1 Feet || |yes| 
 |13|What is the budget that you haver?|not more than 5k|| |yes| 
 |14|How many bot of this type you need ?|right now one| | | yes|
-|15|How many seed planting arm you need in  the bot? |one| yes|| 
+|15|How many seed planting arm you need in  the bot? |one| ||yes| 
 |16|How many seeds you want to plant in one bed?| 9| | yes | 
 |18|do you need automatic plastic covering in it?|yes||yes | |
 |19|Do you need automatic planting in it?|yes||yes | |

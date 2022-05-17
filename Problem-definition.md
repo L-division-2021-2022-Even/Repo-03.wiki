@@ -19,3 +19,6 @@
 |18|do you need automatic plastic covering in it?|yes||yes | |
 |19|Do you need automatic planting in it?|yes||yes | |
 |20|Do you need automatic watering in it?|yes||yes | |
+
+# PROBLEM DEFINITION
+To design a mechanical bot which is automated in soil bed green farming ,which runs using battery. It is able to sow seeds of different breed in same soil bed with uniform and minimum space required for seed to grow. The bot should also have a sensor which tell us about the water level in the soil bed. It is ok if the bot does not have any sunlight regulating system ,also the bot should be stagnant (don not move from one place to another). The bot should be able to cover a bed of dimension 1X1 feet ,it should have only 1 arm which is able to plants nearly 9 seeds at a stage. It should be cost effective ( below 5K). The bot should be able to do basics function like planting the seeds ,watering the seeds, and covering the whole soil bed after finishing planting and watering.	

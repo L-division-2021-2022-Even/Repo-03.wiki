@@ -1,13 +1,21 @@
 |S.No.|Questions|Answers|Objective|Functions|Contraint|
 |-----|---------|-------|---------|---------|---------|
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| |
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
-|01|which type of modern agri bot do you want?|soil bed farming bot|yes| | 
+|01|which type of modern agri bot do you want?|soil bed farming bot| yes| | 
+|02|which type of farming you want to do with the bot?|greenhouse farming in backyard |yes| |
+|03|Do you need a bot which regulate heat?|No| yes| | 
+|04|Do you need a sensor for watering of plants?|Yes| yes| | 
+|05|Do you need automatic sunlight focusing in it?|No|yes| | 
+|06|Do you need the bot to move from one place to another ?|No|yes| | 
+|07|do you need a battery or fuel based bot?|Battery bot|yes| | 
+|08|Will you be growing different breeds of plant or similar in same bed?|Different breed|yes| | 
+|09|Should the farming be uniform or random position?|Uniform| yes| | 
+|10|do you need a typical greenhouse farming or custom green house-farming?|Typical green house|yes| | 
+|11|do you need app controled or automatic bot?|app controlled |yes| | 
+|12|What is the dimension of bed you will be using?|1Feet X 1 Feet || |yes| 
+|13|What is the budget that you haver?|not more than 5k|| |yes| 
+|14|How many bot of this type you need ?|right now one| | | yes|
+|15|How many seed planting arm you need in  the bot? |one| yes|| 
+|16|How many seeds you want to plant in one bed?| 9| | yes | 
+|18|do you need automatic plastic covering in it?|yes||yes | |
+|19|Do you need automatic planting in it?|yes||yes | |
+|20|Do you need automatic watering in it?|yes||yes | |

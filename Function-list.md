@@ -9,6 +9,9 @@
 |05|-|storage of water|
 |06|-|watering of plants|
 |07|-|find the location for planting of seeds|
+|08|-|planting of seeds|
+|09|-|sensing of water level in soil bed|
+|10|-|covering of soil bed|
 
 
 

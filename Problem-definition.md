@@ -34,11 +34,13 @@ To design a mechanical bot which is semi-automated in soil bed farming ,which ru
 # 1.4 Identifying Constraints:
 |Sl.No|Constraints|
 |-----|-----------|
-|1|Machine should of dimension 1X1.|
-|2||
-
-# PROBLEM DEFINITION 1.1:
-To design a mechanical bot which is automated in soil bed green farming ,which runs using battery. It is able to sow seeds of different breed in same soil bed with uniform and minimum space required for seed to grow. The bot should also have a sensor which tell us about the water level in the soil bed. It is ok if the bot does not have any sunlight regulating system ,also the bot should be stagnant (don not move from one place to another). The bot should be able to cover a bed of dimension 1X1 feet ,it should have only 1 arm which is able to plants nearly 9 seeds at a stage. It should be cost effective ( below 5K).
+|1|Machine should be of dimension 1X1.|
+|2|Cost of machine should be about 3k.|
+|3|The machine should plant atleast 2 seeds in one bed.|
+|4|the machine should complete nearly 10 beds in one hour|
+|5|machine should work for atleast 5 hours continuously|
+# PROBLEM DEFINITION VERSION 1.1:
+To design a mechanical bot which is semi-automated in soil bed farming ,which runs using battery. It should be easy to use and durable. The bot should also have a sensor which tell us about the water level in the soil bed. Also the bot should be fixed.Machine should be of dimension 1X1.Cost of machine should be about 3k.The machine should plant atleast 2 seeds in one bed.The machine should plant atleast 2 seeds in one bed and work for 5 hrs continuously.
 
 # 3
 |S.No.|Questions|Answers|Objective|Functions|Contraint|

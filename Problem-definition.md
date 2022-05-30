@@ -1,3 +1,5 @@
+# Need statement:
+ Due to lack of labour and to increase the yield, few agriculturists in a village want to ho for mechanization of various process involved in farming. Now they are in need of automated solutions for processes like seed sowing, plantation and harvesting. 
 # 1.1 Question and answer
 |Sl.No|Questions|Answers|Objective/Functions/Contraint|
 |-----|---------|-------|------------------------------|

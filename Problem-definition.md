@@ -1,5 +1,5 @@
 # 1.1 Question and answer
-|Sl.No|Questions|Answers|OObjective/Functions/Contraint|
+|Sl.No|Questions|Answers|Objective/Functions/Contraint|
 |-----|---------|-------|------------------------------|
 |1|should the machine be automatic or manual?|the machine should be semiautomatic|Objective|
 |2|machine should be fixed or portable?|The machine should be fixed|Objective|
@@ -10,6 +10,15 @@
 |6|how much cost do you expect?|around 3k|Constraint|
 |7|Do you need a bot which can also sense water level?|No|Function|
 |8|Do you need as functions?|it should indicate when showing is done, water the seeds sown.|Function|
+# 1.2 Basic survey and requiement.
+|Sl.No|Obesrvation from Surveys|Reuirements|
+|-----|------------------------|-----------|
+|1|Sensor to check water levels in soil.|When watering the plants|
+|2|No. of seeds to be sown.|tow in 1X1 bed|
+|3|Materials to be used|Materials used to build must be non-Toxic,light weight and should be duralbe|
+|4|Uasage of machine|Machine should be easy to use.|
+|5|Use of technology.|Maintainance o0f machine should be available using app.|
+
 # 1
 |S.No.|Questions|Answers|Objective|Functions|Contraint|
 |-----|---------|-------|---------|---------|---------|

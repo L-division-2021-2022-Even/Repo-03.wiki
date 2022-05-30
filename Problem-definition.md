@@ -1,3 +1,15 @@
+# 1.1 Question and answer
+|Sl.No|Questions|Answers|OObjective/Functions/Contraint|
+|-----|---------|-------|------------------------------|
+|1|should the machine be automatic or manual?|the machine should be semiautomatic|Objective|
+|2|machine should be fixed or portable?|The machine should be fixed|Objective|
+|3|Do you need a battery utilising bot or direct connection one?|direct connection|Objective|
+|3|what should be the size of machine? |It should be of size that can hold a soil bed of 1X1 feet|Constraint|
+|4|how many plants should it plant in one time?|one or two at a time.|Constraint|
+|5|how many seeds you need to sow in one hour?|atleast 10| Constraint|
+|6|how much cost do you expect?|around 3k|Constraint|
+|7|Do you need a bot which can also sense water level?|No|Function|
+|8|Do you need as functions?|it should indicate when showing is done, water the seeds sown.|Function|
 # 1
 |S.No.|Questions|Answers|Objective|Functions|Contraint|
 |-----|---------|-------|---------|---------|---------|

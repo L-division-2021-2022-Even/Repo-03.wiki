@@ -22,8 +22,8 @@
  # 5.1 Justifications for score given 
 |Design No.| Design objectives | Scores allocated| Justification for the score|
 |--|--|--|---|
-|01||-3|Design 3 is more easy to shift from place to place.|
-||Low maintainence|+5 |it has less maintainence |
+|01|saftey|datum|desgin 1 is standard for satey |
+||cost|datum|most acceptable|
 ||cutting maximum leafy vegetables in given time|-14|Dessign 3 easily can cut and pack maximum leafy vegetables in given time.|
 ||aesthetics|-2|It is less good looking than Design 3.|
 ||low cost|8|Cost for building this bot is less than for building Design 3. |

@@ -19,33 +19,25 @@
 |score -| | |37 |12 |6 |
 |Total| | | -37| -3| -6|
 
- # 5.1 Justifications for score given 
+ # 3.3 Justifications for score given 
 |Design No.| Design objectives | Scores allocated| Justification for the score|
 |--|--|--|---|
 |01|saftey|datum|desgin 1 is standard for satey |
 ||cost|datum|most acceptable|
-||cutting maximum leafy vegetables in given time|-14|Dessign 3 easily can cut and pack maximum leafy vegetables in given time.|
-||aesthetics|-2|It is less good looking than Design 3.|
-||low cost|8|Cost for building this bot is less than for building Design 3. |
-||safety|-9|It has less safety as the blades are not protected properly .|
-|02|Portability|+3|It is more portable to carry  than Design 3.|
-||Low maintainence|+5|It requires less maintainence.|
-||cutting maximum leafy vegetables in given time|-7||
-||aesthetics|||
-||low cost|||
-||safety|||
-|03|Portability|Datum||
-||Low maintainence|Datum||
-||cutting maximum leafy vegetables in given time|Datum|
-||aesthetics|Datum||
-||low cost|Datum||
-||safety|Datum||
-|04|Portability|||
-||Low maintainence|||
-||cutting maximum leafy vegetables in given time||
-||aesthetics|||
-||low cost|||
-||safety|||
+||storing capacity|datum|most basic design |
+||dropping mechanism|datum|most basic design|
+|02|safety|0|equal to design 1|
+||cost|-12|too much cost when compared to design 1|
+||storing capacity|-18|much less storage when compared to design 1|
+||dropping mechanism|-7|less efficient when compared to design 1|
+|03|safety|0|equal to design 1|
+||cost|-12|much more when compare to design 1|
+||storing capacity|+9|storing capacity is more efficient than design 1|
+||dropping mechanism|0|equal to design 1|
+|04|safety|0|equal to design 1|
+||cost|-6|cost more than design 1|
+||storing capacity|0|equal to design 1|
+||dropping mechanism|0|equal to design 1|
 ## 3.4 Selected Design
 
 ## 3.6 Sub-system

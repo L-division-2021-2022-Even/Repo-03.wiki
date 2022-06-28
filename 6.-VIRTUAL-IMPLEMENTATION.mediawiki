@@ -2,5 +2,4 @@
 
 |Subsystem|Parts|Person responsible|
 |---------|-----|------------------|
-|Compost pit|water storageorganic waste storage
-||
+|Compost pit|water storageorganic waste storage||

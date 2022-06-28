@@ -1,5 +1,0 @@
-#6.1 3D modeling and Bill of materials
-
-|Subsystem|Parts|Person responsible|
-|---------|-----|------------------|
-|Compost pit|water storage||
